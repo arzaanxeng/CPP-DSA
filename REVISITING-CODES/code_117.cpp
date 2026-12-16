@@ -14,8 +14,12 @@ public:
 };
 
 int findNodeVal(Node* head , int k ){
+    if( head == nullptr ) return -1; // Empty Linked List 
     auto ptr = head;
-    for( int i = 1 ; i <= k-1 ; i++ ) ptr = ptr->next;
+    for( int i = 1 ; i <= k-1 ; i++ ){
+        ptr = ptr->next;
+        if( ptr == nullptr ) return -1; // Value of k exceeds the length of the given Linked List 
+    }
     return ptr->val;
 }
 
