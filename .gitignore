@@ -8,4 +8,5 @@ INTERMEDIATE-CPP/code_*[^.cpp]
 ARRAYS-CPP/code1
 REVISITING-CODES/code_*[^.cpp]
 LINKEDLIST-CPP/code_*[^.cpp]
+STACK-QUEUE-CPP/code_*[^.cpp]
 .vscode/
