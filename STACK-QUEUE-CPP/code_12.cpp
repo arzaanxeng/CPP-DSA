@@ -54,6 +54,8 @@ int main(void) {
 #include <vector>
 using namespace std;
 
+#define int long long
+
 // Finds the index of the first shorter bar to the RIGHT of each index i.
 // If no shorter bar exists on the right, the wall is placed at n (past the end).
 vector<int> getRightNextSmallerIdx(const vector<int>& A) {
@@ -94,7 +96,7 @@ vector<int> getLeftNextSmallerIdx(const vector<int>& A) {
     return ans;
 }
 
-int main(void) {
+signed main(void) {
     vector<int> heights = {2, 1, 5, 6, 2, 3};
     int n = static_cast<int>(heights.size());
     int ans = 0; // Tracks the largest rectangle area found so far
